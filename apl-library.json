@@ -1,0 +1,20 @@
+{
+  "name": "typer",
+  "package": "typer",
+  "version": "1.0.0",
+  "title": "مكتبة typer — أوامر الطرفية للغة APL",
+  "description": "أوامر الطرفية. كلمات عربية للغة APL تلف حزمة typer.",
+  "entry": "typer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "typer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "typer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-typer"
+}
